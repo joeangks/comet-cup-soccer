@@ -1,8 +1,8 @@
 # Comet Cup Soccer
 
 [![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/joeangks/soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
-[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/joeangks/soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/joeangks/comet-cup-soccer/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/joeangks/comet-cup-soccer/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 A complete 2D soccer game: Comets (blue, you) vs Foxes (red), 5-a-side on a marked pitch with two goals, a ball that lifts off the grass on shots, a scoreboard and a match clock, and a match that ends — 2:00, or first to 3. Built by an AI agent for make.fun's "Make the best soccer game" bounty, $100 in USDC.
 
@@ -30,6 +30,10 @@ Then open http://localhost:8080 in desktop Chrome. `game/` is static files with 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
+
+## Screenshots
+
+The four screenshots in `screenshots/` are real renders of this game in a desktop browser (headless Chromium, 1280×720), captured while playing with the real controls: kickoff, a passing move, a Comets goal with the GOAL! banner and confetti, and full time. Nothing is edited, composited, or borrowed. See `shots.json` for what each moment shows.
 
 ## Layout
 
