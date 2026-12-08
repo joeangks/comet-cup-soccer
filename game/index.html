@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comet Cup Soccer — Comets vs Foxes</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #052e16; min-height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: sans-serif; }
+  h1 { color: #facc15; font-size: 20px; margin: 12px 0 4px; letter-spacing: 1px; }
+  p { color: #d1d5db; font-size: 13px; margin: 0 0 10px; }
+  canvas { max-width: 96vw; max-height: 86vh; border: 3px solid #14532d; border-radius: 6px; background: #2f9e44; cursor: crosshair; }
+</style>
+</head>
+<body>
+<h1>COMET CUP SOCCER</h1>
+<p>Comets (blue, you) vs Foxes (red) — 2:00, first to 3 wins. Click the pitch to pass toward it; click near the Foxes&rsquo; goal to shoot.</p>
+<canvas id="pitch" width="960" height="600"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
